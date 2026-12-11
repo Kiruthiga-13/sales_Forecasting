@@ -1,0 +1,5 @@
+MODEL EVALUATION REPORT
+=======================
+MAE: 721.98
+RMSE: 852.39
+Test Records: 10

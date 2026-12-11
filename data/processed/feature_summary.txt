@@ -1,0 +1,4 @@
+FEATURE ENGINEERING REPORT
+Total daily records: 53
+Total revenue: 769515.86
+Features created: 8

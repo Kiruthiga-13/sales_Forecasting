@@ -1,0 +1,26 @@
+{
+    "features": [
+        "Year",
+        "Month",
+        "Day",
+        "DayOfWeek",
+        "Previous_Day_Sales",
+        "Previous_7_Day_Avg"
+    ],
+    "mean": {
+        "Year": 2022.0,
+        "Month": 11.527777777777779,
+        "Day": 15.666666666666666,
+        "DayOfWeek": 2.9166666666666665,
+        "Previous_Day_Sales": 14275.434769444446,
+        "Previous_7_Day_Avg": 14131.783092460317
+    },
+    "scale": {
+        "Year": 1.0,
+        "Month": 0.4992277987669842,
+        "Day": 7.940752833047731,
+        "DayOfWeek": 2.032718486275078,
+        "Previous_Day_Sales": 2736.7821136729353,
+        "Previous_7_Day_Avg": 1164.413384388773
+    }
+}

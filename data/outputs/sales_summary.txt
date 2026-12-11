@@ -1,0 +1,23 @@
+SALES FORECASTING - EDA REPORT
+========================================
+Total Orders: 254
+Total Revenue: 769,515.86
+Average Revenue: 3,029.59
+Best Selling Product: Burgers
+Top Revenue City: Lisbon
+
+PRODUCT SALES:
+           Product  Quantity     Revenue
+           Burgers  29022.31 376999.8069
+             Fries  32034.34 125674.2903
+Chicken Sandwiches  11135.92 114641.6950
+         Beverages  34983.14 103200.2630
+     Sides & Other   9819.60  48999.8040
+
+CITY SALES:
+  City     Revenue
+Berlin 100600.1313
+Lisbon 241714.1157
+London 211201.0406
+Madrid 136200.2665
+ Paris  79800.3051
